@@ -18,7 +18,7 @@ FIRMWARE_FILES := booter_load_tu102.bin gsp_tu10x.bin gsp_boot_tu102.bin \
                   gsp_boot_desc_tu102.bin sec2_bl_tu102.bin v67-tu102-$(NV).bin
 LICENSES       := licenses/GPL-2.0.txt licenses/NVIDIA-MIT.txt
 NV_SOURCE      := NVIDIA-kernel-module-source-$(NV)
-NV_UTILS       := nvidia-utils-$(NV)-1-x86_64_v3.pkg.tar.zst
+NV_UTILS       := nvidia-utils-$(NV)-1-x86_64.pkg.tar.zst
 
 TARBALL := $(abspath $(DISTDIR))/turing-unlock-$(VERSION).tar.xz
 DEBDIR  := $(abspath $(DISTDIR))/deb
